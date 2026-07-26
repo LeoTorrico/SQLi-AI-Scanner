@@ -1,0 +1,8 @@
+# Archivos de sistema/editor a nivel de repositorio
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Ver sqli-ai-scanner/.gitignore para las reglas específicas del prototipo
+# (node_modules/, dist/, .env, *.sqlite, tools/ghauri-src/, etc.)

@@ -1,0 +1,14 @@
+node_modules/
+dist/
+*.sqlite
+.env
+
+# Herramienta de terceros clonada localmente por install-engines.bat / install_engines.py
+# (ver ENGINES.md) — no se versiona en este repositorio.
+tools/ghauri-src/
+
+# Editores / SO
+.vscode/
+.idea/
+.DS_Store
+*.log
